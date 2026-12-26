@@ -1,0 +1,25 @@
+[*]
+indent_style = space
+indent_size = 4
+
+root = true
+
+[*.cs]
+indent_style = space
+indent_size = 4
+
+# Place opening braces on the new line.
+csharp_new_line_before_open_brace = all
+
+# Use braces for control flow statements.
+csharp_prefer_braces = true
+
+csharp_new_line_before_else = true
+csharp_new_line_before_catch = true
+csharp_new_line_before_finally = true
+
+# Prefer spaces after commas.
+csharp_space_after_comma = true
+
+# Prefer spaces around binary operators.
+csharp_space_around_binary_operators = before_and_after
